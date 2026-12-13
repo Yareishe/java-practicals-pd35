@@ -27,12 +27,14 @@
 - Звіт: practical-03-calculator/docs/calculator-report.pdf
 - Запуск і тести: перейдіть у каталог проєкту; виконайте mvn test та mvn exec:java
 
-## Практична №4 — матеріали до обробки замовлень
+## Практична №4 — багатопотокова система управління замовленнями
 
-Окрема папка з PDF-підказками про generics, лямбда-вирази та Java-модулі. У PDF немає повного формулювання завдання, тому реалізації практичної №4 ще немає.
+Модульна система з узагальненими моделями Product/Order, типами Electronics і Clothing, Lombok Builder, JavaFaker, пулом потоків і потокобезпечним сховищем.
 
-- Матеріали: practical-04-order-processing-hints/
-- PDF: practical-04-order-processing-hints/docs/assignment-04-hints.pdf
+- Проєкт: practical-04-order-processing/
+- Модулі: order-processing, order-storage, order-sync
+- Запуск: з каталогу проєкту виконайте команди з його README
+- Підказки до завдання: practical-04-order-processing-hints/docs/assignment-04-hints.pdf
 
 ## Практична №5 — скінченний автомат
 
